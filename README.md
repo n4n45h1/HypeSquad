@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  HypeSquadのハウスを選んだり、退室したりできる小さなツールです。<br>
+  HypeSquadのバッチを付けたり、外したりできるツールです。<br>
   <a href="https://n4n45h1.github.io/HypeSquad/web/">ブラウザ版</a>とPython版、好きなほうでどうぞ。
 </p>
 
@@ -24,7 +24,7 @@ Discordのプロフィールに付く、3種類のバッジです。
 | **Brilliance (2)** | <img width="20" alt="Brillianceのバッジ" src="https://i.imgur.com/T1PAb8K.png"> | 赤 |
 | **Balance (3)** | <img width="20" alt="Balanceのバッジ" src="https://i.imgur.com/EchSusJ.png"> | 青緑 |
 
-> ⚠️ 2025年10月中旬頃のDiscordアップデートで、ユーザーがHypeSquadに加入するための画面が削除されました。このツールは非公式のAPIを使うため、今後も動くことやバッジが表示されることは保証できません。
+> ⚠️ 2025年10月中旬頃のDiscordアップデートで、ユーザーがHypeSquadに加入するための画面が削除されました。このツールは非公式のAPIを使うため、今後も動くことかはわかりません
 
 [Hypesquadの詳しい説明はこちら（Discord公式）](https://support.discord.com/hc/ja/articles/360007553672-HypeSquad%E3%83%8F%E3%82%A6%E3%82%B9%E3%81%AE%E8%A9%B3%E7%B4%B0)
 
@@ -36,7 +36,6 @@ Discordのプロフィールに付く、3種類のバッジです。
 
 **[ここを開く](https://n4n45h1.github.io/HypeSquad/web/)** → 自分のトークンを入力 → 好きなハウスのボタンを押すだけ。退室ボタンもあります。入力したトークンはページに保存せず、操作後に消去します。
 
-ブラウザのCORS制限でDiscordへの通信がブロックされることがあります。そのときは下のPython版を試してください。
 
 ### Python版 
 
@@ -69,7 +68,6 @@ python hypesquad.py --house leave
 | `401` | トークンが無効・期限切れかも。確認してください。 |
 | `403` | Discord側が操作を拒否しています。 |
 | `429` | 少し時間をおいてから再試行してください。 |
-| Web版の通信エラー | CORS制限や通信環境を確認。Python版も試してください。 |
 | その他のエラー | Discord側でAPIが変わった可能性があります。 |
 
 **トークンはパスワードと同じくらい大事です。** Issueやスクリーンショットに貼らないでください。第三者のCORS回避プロキシにも送らないでください。漏れたかもしれないときはDiscordのパスワードを変更してください。
