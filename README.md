@@ -46,7 +46,7 @@ python -m pip install -r requirements.txt
 python hypesquad.py
 ```
 
-1. `1`〜`3`でハウスを選ぶ。`4`は退室。
+1. `1`〜`3`でバッチを選ぶ。`4`は削除。
 2. 自分のトークンを入力する。入力中の文字は表示されません。
 3. 結果が表示されたら完了。
 
