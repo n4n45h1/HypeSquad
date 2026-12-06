@@ -1,4 +1,4 @@
-# Discord HypeSquad Badge Get Tool
+# Hypesquad Badge
 
 <p align="center">
   <img width="400" alt="HypeSquad Banner" src="https://i.imgur.com/b3acpXM.png">
